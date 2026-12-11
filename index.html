@@ -127,6 +127,11 @@
     margin:0 0 .2rem; line-height:1.15;
   }
   .expansion { color:var(--muted); font-size:.95rem; margin:0 0 .9rem; font-style:italic; }
+  .project-award {
+    margin:0 0 .9rem; padding:.45rem .75rem; border-inline-start:3px solid var(--accent);
+    background:var(--card); color:var(--muted); font-size:.95rem;
+  }
+  .project-award strong { display:block; color:var(--accent); }
   .pitch { font-size:1.08rem; margin:0 0 .8rem; }
   .detail { color:var(--muted); margin:0 0 1.1rem; }
   .tech { display:flex; flex-wrap:wrap; gap:.4rem; margin:0 0 1.1rem; padding:0; list-style:none; }
@@ -314,8 +319,7 @@
       <ul class="proj-links">
         <li><a href="https://github.com/maxconwa/Locomanipulation_game">Code</a></li>
         <li><a href="assets/game-theoretic/cooperative-loco-manipulation.pdf">Workshop paper</a></li>
-        <li class="plain">Accepted to the CoRL 2026 workshop on Open Problems in Contact-Rich
-          Loco-Manipulation</li>
+        <li class="plain">In submission to RSS</li>
       </ul>
     </div>
   </article>
@@ -343,31 +347,32 @@
     </div>
   </article>
 
-  <!-- A div, not an article, so the completed cards keep their left/right alternation. -->
-  <div class="project">
+  <h3 class="subhead">Completed</h3>
+
+  <article class="project" id="runtime-safety">
     <div class="project-media">
-      <a href="assets/contact-anticipation/cover.png">
-        <img class="frame" src="assets/contact-anticipation/cover.png" width="1200" height="1185" loading="lazy"
-             alt="A humanoid torso with both arms raised as a red ball moves past it; dashed red lines run from the ball to the left wrist, the chest, and the right forearm."></a>
+      <video controls playsinline preload="none" width="1920" height="1080"
+             poster="assets/runtime-safety/presentation-poster.jpg"
+             aria-label="Runtime Safety and Emergency Stops workshop presentation">
+        <source src="assets/runtime-safety/presentation.mp4" type="video/mp4">
+        <p>Your browser cannot play this video.
+           <a href="assets/runtime-safety/presentation.mp4">Download the presentation (MP4)</a>.</p>
+      </video>
     </div>
     <div class="project-body">
-      <h4>Contact Anticipation can Reduce Collision Avoidance Sample-Efficiency</h4>
-      <p class="pitch">Hypothesis: a proximity world model that lets a robot anticipate when and
-        where contact will happen will improve its ability to avoid collisions with obstacles.
-        Tested by training a Unitree H1-2 humanoid to play dodgeball.</p>
-      <p class="detail">Carson Kohlbrenner, William Xie, Max Conway, Nikolaus Correll, and
-        Alessandro Roncone.</p>
-      <ul class="tech">
-        <li>Reinforcement learning</li><li>Unitree H1-2</li><li>World models</li>
-        <li>Collision avoidance</li>
-      </ul>
+      <h4>Runtime Safety and Emergency Stops on a Full-Size Humanoid</h4>
+      <p class="expansion">Deployment Lessons and a Case for Graduated Force Authority</p>
+      <p class="project-award"><strong>Best Spotlight Presentation Award</strong>
+        IEEE Humanoids 2026 Workshop on Humanoid Robot Safety</p>
+      <p class="detail">The paper shares lessons from deploying a full-size humanoid in the lab
+        and makes the case for limiting how much force the robot can apply before an emergency
+        stop is needed.</p>
       <ul class="proj-links">
-        <li class="plain">Accepted to the CoRL 2026 workshop &ldquo;Do Robots Need World Models?&rdquo;</li>
+        <li><a href="assets/runtime-safety/runtime-safety-emergency-stops.pdf">Workshop paper</a></li>
+        <li><a href="https://sites.google.com/view/humanoid-safety-workshop/humanoids-safety-workshop">Workshop</a></li>
       </ul>
     </div>
-  </div>
-
-  <h3 class="subhead">Completed</h3>
+  </article>
 
   <article class="project">
     <div class="project-media">
@@ -402,6 +407,29 @@
         <li><a href="https://github.com/correlllab/GOLEM">Code</a></li>
         <li><a href="https://arxiv.org/abs/2608.21550">Paper</a></li>
         <li class="plain">In submission to IEEE RA-L</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="project">
+    <div class="project-media">
+      <a href="assets/contact-anticipation/cover.png">
+        <img class="frame" src="assets/contact-anticipation/cover.png" width="1200" height="1185" loading="lazy"
+             alt="A humanoid torso with both arms raised as a red ball moves past it; dashed red lines run from the ball to the left wrist, the chest, and the right forearm."></a>
+    </div>
+    <div class="project-body">
+      <h4>Contact Anticipation can Reduce Collision Avoidance Sample-Efficiency</h4>
+      <p class="pitch">Hypothesis: a proximity world model that lets a robot anticipate when and
+        where contact will happen will improve its ability to avoid collisions with obstacles.
+        Tested by training a Unitree H1-2 humanoid to play dodgeball.</p>
+      <p class="detail">Carson Kohlbrenner, William Xie, Max Conway, Nikolaus Correll, and
+        Alessandro Roncone.</p>
+      <ul class="tech">
+        <li>Reinforcement learning</li><li>Unitree H1-2</li><li>World models</li>
+        <li>Collision avoidance</li>
+      </ul>
+      <ul class="proj-links">
+        <li class="plain">Accepted to the CoRL 2026 workshop &ldquo;Do Robots Need World Models?&rdquo;</li>
       </ul>
     </div>
   </article>
@@ -509,6 +537,14 @@
   <!-- Newest first. Copy an <li>, change the <time> and the text. -->
   <ul class="entries updates">
     <li>
+      <div class="when"><time datetime="2026-12-11">11 December 2026</time></div>
+      <div>
+        <div class="role">Best Spotlight Presentation Award</div>
+        <p class="note">Our paper, &ldquo;<a href="assets/runtime-safety/runtime-safety-emergency-stops.pdf">Runtime Safety and Emergency Stops on a Full-Size Humanoid: Deployment Lessons and a Case for Graduated Force Authority</a>,&rdquo; received the award at the
+          <a href="https://sites.google.com/view/humanoid-safety-workshop/humanoids-safety-workshop">IEEE Humanoids 2026 Workshop on Humanoid Robot Safety</a>.</p>
+      </div>
+    </li>
+    <li>
       <div class="when"><time datetime="2026-11-28">28 November 2026</time></div>
       <div>
         <div class="role">Workshop paper accepted to Humanoids 2026</div>
@@ -585,11 +621,11 @@
       <div class="title"><a href="assets/runtime-safety/runtime-safety-emergency-stops.pdf">Runtime Safety and Emergency Stops on a Full-Size Humanoid: Deployment Lessons and a Case for Graduated Force Authority</a></div>
       <div class="authors"><span class="me">Max Conway</span>, Yutong Zhang, Allen Devaraj,
         William Xie, Alessandro Roncone, Nikolaus Correll</div>
+      <div><strong>Best Spotlight Presentation Award</strong></div>
       <div class="venue"><span class="tag">Workshop</span>Humanoids 2026 Workshop: Humanoid Robot
         Safety &mdash; Bridging Research, Industry Deployment, and Standards &middot;
         <a href="https://sites.google.com/view/humanoid-safety-workshop/humanoids-safety-workshop">Workshop</a> &middot;
-        <a href="assets/runtime-safety/runtime-safety-emergency-stops.pdf">PDF</a> &middot;
-        <a href="https://www.youtube.com/watch?v=Wa70oKtmtLM">Motivating video (New York Post)</a></div>
+        <a href="assets/runtime-safety/runtime-safety-emergency-stops.pdf">PDF</a></div>
     </li>
     <li>
       <div class="title">Contact anticipation can reduce collision avoidance sample-efficiency</div>
